@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.example.ouradacity.refresh</string>
+		<string>com.example.ouradacity.sync</string>
+	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Oura-dacity</string>
+	<key>CFBundleExecutable</key>
+	<string>OuraApp</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>Oura-dacity</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>MinimumOSVersion</key>
+	<string>17.0</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Oura-dacity connects to your Oura ring over Bluetooth to read your health data on-device.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Oura-dacity connects to your Oura ring over Bluetooth to read your health data on-device.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Oura-dacity reads your food, weight, body fat, workouts and basic details from Apple Health to show them next to your ring data. It all stays on this iPhone.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Oura-dacity uses write access only when you choose to export ring-derived sleep, activity, and heart measurements to Apple Health.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Oura-dacity checks when you last walked so it can remind you to stand up. It stays on this iPhone.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+		<string>fetch</string>
+		<string>processing</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+</dict>
+</plist>

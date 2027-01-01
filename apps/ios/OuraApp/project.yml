@@ -1,0 +1,141 @@
+# XcodeGen spec. Generate the Xcode project with: xcodegen generate
+# Change com.example.ouradacity and DEVELOPMENT_TEAM to your own first (see the README).
+name: OuraApp
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    MARKETING_VERSION: "0.1.3"
+    CURRENT_PROJECT_VERSION: "55"
+    PRODUCT_BUNDLE_IDENTIFIER: com.example.ouradacity
+    TARGETED_DEVICE_FAMILY: "1"   # iPhone only (no iPad multitasking orientation reqs)
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_ENTITLEMENTS: OuraApp.entitlements
+    DEVELOPMENT_TEAM: ""   # your Apple developer team ID
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    STRING_CATALOG_GENERATE_SYMBOLS: YES
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+
+targets:
+  OuraApp:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_EMIT_LOC_STRINGS: YES
+        STRING_CATALOG_GENERATE_SYMBOLS: YES
+        TARGETED_DEVICE_FAMILY: "1"   # iPhone-only (target-level, overrides xcodegen's 1,2 default)
+        OTHER_LDFLAGS: [-lsqlite3]
+    sources:
+      - path: OuraApp.swift
+      - path: LiveRing.swift
+      - path: Scores.swift
+      - path: TodayView.swift
+      - path: LiveHeartView.swift
+      - path: RingView.swift
+      - path: DemoData.swift
+      - path: LocalStore.swift
+      - path: Workouts.swift
+      - path: HealthReader.swift
+      - path: Cut.swift
+      - path: Bloods.swift
+      - path: BloodAnalysis.swift
+      - path: BloodCompareView.swift
+      - path: CoachFeed.swift
+      - path: WidgetShared.swift
+      - path: BackgroundSync.swift
+      - path: Motion.swift
+      - path: Reactor.swift
+      - path: SleepPage.swift
+      - path: Stress.swift
+      - path: Tags.swift
+      - path: Goals.swift
+      - path: BloodRange.swift
+      - path: BodyCheck.swift
+      - path: Caffeine.swift
+      - path: GymHabit.swift
+      - path: WalkFinder.swift
+      - path: MuscleGuard.swift
+      - path: Heartbeat.swift
+      - path: WorkoutDetector.swift
+      - path: MorningBrief.swift
+      - path: Coach.swift
+      - path: Lifts.swift
+      - path: Reminders.swift
+      - path: VitalsView.swift
+      - path: TrainView.swift
+      - path: BodyView.swift
+      - path: AppTabs.swift
+      - path: Models.swift
+      - path: Core.swift
+      - path: SleepStaging.swift
+      - path: IbiCorrection.swift
+      - path: WorkCoordinator.swift
+      - path: Components.swift
+      - path: Reports.swift
+      - path: DayExport.swift
+      - path: RawData.swift
+      - path: ResearchExport.swift
+      - path: HeartRate.swift
+      - path: Theme.swift
+      - path: BLETransport.swift
+      - path: RingSync.swift
+      - path: ProfileSettings.swift
+      - path: ModelProgress.swift
+      - path: CrashCatch.c
+      - path: CrashCatch.h
+      - path: Diagnostics.swift
+      - path: HealthExport.swift
+      - path: ../generated/oura_core.swift
+      - path: Assets.xcassets
+    dependencies:
+      - sdk: HealthKit.framework
+      - framework: ../OuraCore.xcframework
+        embed: false
+      - target: OuraWidget
+
+  OuraWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: OuraWidget/OuraWidget.swift
+      - path: WidgetShared.swift
+    info:
+      path: OuraWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Oura-dacity
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.ouradacity.widget
+        CODE_SIGN_ENTITLEMENTS: OuraWidget/OuraWidget.entitlements
+        TARGETED_DEVICE_FAMILY: "1"
+
+  OuraAppTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: OuraApp
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  OuraApp:
+    build:
+      targets:
+        OuraApp: all
+    test:
+      targets: [OuraAppTests]

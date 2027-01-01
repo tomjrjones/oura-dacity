@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/oura-core",
+    "crates/oura-summary",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/Th0rgal/open_health"
+
+[profile.release]
+lto = true
+strip = true
