@@ -8,6 +8,14 @@ I own an Oura Gen3. Without a membership I couldn't see most of my own data, so 
 
 > **Unofficial.** Not affiliated with, endorsed by or supported by Oura. "Oura" is a trademark of its owner. This is a personal project, not a medical device, and nothing in it is medical advice.
 
+## Watch the demo
+
+<p align="center"><a href="https://github.com/tomjrjones/oura-dacity/releases/download/demo-video/oura-dacity-demo.mp4"><img src="docs/demo-video.webp" width="520" alt="Play the 40-second Oura-dacity demo video"></a></p>
+
+<p align="center"><a href="https://github.com/tomjrjones/oura-dacity/releases/download/demo-video/oura-dacity-demo.mp4"><b>Watch the 40-second demo</b></a> (23 MB download, with sound)</p>
+
+## Screenshots
+
 | Today | Live heart rate | Sleep |
 |---|---|---|
 | <img src="docs/screenshots/today.webp" width="260" alt="Today, with a recovery score of 45 and advice to swap the gym for a walk"> | <img src="docs/screenshots/live.webp" width="260" alt="Live heart rate at 61 bpm with a moving heart line"> | <img src="docs/screenshots/sleep.webp" width="260" alt="Sleep score of 74 with a chart of estimated sleep stages"> |
