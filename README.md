@@ -10,9 +10,9 @@ I own an Oura Gen3. Without a membership I couldn't see most of my own data, so 
 
 ## Watch the demo
 
-<p align="center"><a href="https://github.com/tomjrjones/oura-dacity/releases/download/demo-video/oura-dacity-demo.mp4"><img src="docs/demo-video.webp" width="520" alt="Play the 40-second Oura-dacity demo video"></a></p>
+<p align="center"><a href="https://tomjrjones.github.io/oura-dacity/"><img src="docs/demo-video.webp" width="520" alt="Play the 40-second Oura-dacity demo video"></a></p>
 
-<p align="center"><a href="https://github.com/tomjrjones/oura-dacity/releases/download/demo-video/oura-dacity-demo.mp4"><b>Watch the 40-second demo</b></a> (23 MB download, with sound)</p>
+<p align="center"><a href="https://tomjrjones.github.io/oura-dacity/"><b>Watch the 40-second demo</b></a> (plays in your browser, with sound) · <a href="https://github.com/tomjrjones/oura-dacity/releases/download/demo-video/oura-dacity-demo.mp4">Download it</a></p>
 
 ## Screenshots
 
